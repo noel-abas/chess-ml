@@ -1,0 +1,47 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# macOS generated files
+.DS_Store
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Previous implementations
+/OLD/
+/website/app_v0_1.py
+
+# Large original puzzle database
+/data/puzzles/lichess_db_puzzle.csv.zst
+*.zst
+
+# Historical player data and generated datasets
+/data/games/
+/data/datasets/
+/data/puzzles/mate_puzzles_sample.csv
+
+# Generated outputs
+/outputs/*
+
+# Keep the trained model
+!/outputs/mate_model_combined.npz
+
+# Logs and temporary files
+*.log
+*.tmp
